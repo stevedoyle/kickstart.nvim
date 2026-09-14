@@ -8,4 +8,4 @@ require('render-markdown').setup {
   enabled = false, -- Don't auto-render on load; toggle with <leader>mr
 }
 
-vim.keymap.set('n', '<leader>mr', '<cmd>RenderMarkdown toggle<CR>', { desc = '[M]arkdown [R]ender toggle' })
+vim.keymap.set('n', '<leader>mv', '<cmd>RenderMarkdown toggle<CR>', { desc = '[M]arkdown [V]iew toggle' })
